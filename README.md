@@ -2,6 +2,8 @@
 
 A clean, minimal weather app that fetches real-time weather data for any city using free, no-key APIs.
 
+🔗 **Live Demo:** [vishandeveloper29.github.io/Weather-app](https://vishandeveloper29.github.io/Weather-app/)
+
 ---
 
 ## Features
